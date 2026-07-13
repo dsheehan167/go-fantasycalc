@@ -9,6 +9,7 @@ const (
 	endpointBaseURL = "https://api.fantasycalc.com"
 
 	endpointCurrentValues = "/values/current"
+	endpointValueTrends   = "/players/values/trend"
 
 	// Query parameters
 	queryParamIsDynasty            = "isDynasty"
@@ -18,6 +19,7 @@ const (
 	queryParamTEP                  = "tep"
 	queryParamIncludeAdp           = "includeAdp"
 	queryParamIncludeRosterPercent = "includeRosterPercent"
+	queryParamLastXDays            = "lastXDays"
 )
 
 func (c *Client) buildEndpoint(template string, args ...interface{}) string {
